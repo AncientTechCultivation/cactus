@@ -374,5 +374,13 @@
     "price": 20,
     "image": "/src/images/hysh tee brightgreen.webp",
     "isSold": false
+  },
+  {
+    "itemNumber": "O270",
+    "category": "other",
+    "description": "Steal Your Face Grateful Dead Short Sleeve Shirt. Black and White. Sizes: S, M, L, XL.",
+    "price": 10,
+    "image": "/src/images/syf tee black-white.webp",
+    "isSold": false
   }
 ]
