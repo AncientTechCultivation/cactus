@@ -358,5 +358,13 @@
     "price": 10,
     "image": "/src/images/hysh tee ls purple.webp",
     "isSold": false
+  },
+  {
+    "itemNumber": "O268",
+    "category": "other",
+    "description": "Have You Seen Him Jerry Garcia Short Sleeve Shirt. Tie Dye Indigo. Sizes: M, L.",
+    "price": 20,
+    "image": "/src/images/hysh tee td indigoblue.webp",
+    "isSold": false
   }
 ]
