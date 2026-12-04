@@ -298,9 +298,9 @@
   {
     "itemNumber": "O260",
     "category": "other",
-    "description": "Have You Seen Him Grateful Dead Jerry Garcia koozie. For 12 oz cans. Neon Green.",
-    "price": "2.5",
-    "isSold": false,
-    "image": "/src/images/big_O260.png"
+    "description": "Have You Seen Him Jerry Garcia Koozie. Neon Green. For 12 oz cans.",
+    "price": 2.5,
+    "image": "/src/images/koozie.webp",
+    "isSold": false
   }
 ]
