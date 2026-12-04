@@ -342,5 +342,13 @@
     "price": 10,
     "image": "/src/images/hysh tee purple.webp",
     "isSold": false
+  },
+  {
+    "itemNumber": "O266",
+    "category": "other",
+    "description": "Have You Seen Him Jerry Garcia Long Sleeve Shirt. Black. Sizes: L, XL.",
+    "price": 10,
+    "image": "/src/images/hysh tee ls black.webp",
+    "isSold": false
   }
 ]
