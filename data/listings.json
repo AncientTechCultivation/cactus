@@ -390,5 +390,13 @@
     "price": 10,
     "image": "/src/images/syf tee black-orange.webp",
     "isSold": false
+  },
+  {
+    "itemNumber": "O272",
+    "category": "other",
+    "description": "Steal Your Face Grateful Dead Short Sleeve Shirt. Green and Orange. Sizes: L.",
+    "price": 10,
+    "image": "/src/images/syf tee green-orange.webp",
+    "isSold": false
   }
 ]
