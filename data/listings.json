@@ -398,5 +398,13 @@
     "price": 10,
     "image": "/src/images/syf tee green-orange.webp",
     "isSold": false
+  },
+  {
+    "itemNumber": "O273",
+    "category": "other",
+    "description": "Steal Your Face Grateful Dead Short Sleeve Shirt. Tie Dye Indigo and White. Sizes: S, M, L.",
+    "price": 20,
+    "image": "/src/images/syf tee td indigoblue-white.webp",
+    "isSold": false
   }
 ]
