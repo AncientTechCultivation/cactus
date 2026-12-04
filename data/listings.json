@@ -302,5 +302,13 @@
     "price": 2,
     "image": "/src/images/koozie.webp",
     "isSold": false
+  },
+  {
+    "itemNumber": "O261",
+    "category": "other",
+    "description": "Have You Seen Him Jerry Garcia Short Sleeve Shirt. Black. Sizes: M, L, XL.",
+    "price": 10,
+    "image": "/src/images/hysh black.webp",
+    "isSold": false
   }
 ]
