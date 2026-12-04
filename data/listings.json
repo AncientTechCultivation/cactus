@@ -304,19 +304,19 @@
     "isSold": false
   },
   {
-    "itemNumber": "O262",
-    "category": "other",
-    "description": "Have You Seen Him Jerry Garcia Short Sleeve Shirt. Black. Sizes: M, L, XL.",
-    "price": 10,
-    "image": "/src/images/hysh tee black.webp",
-    "isSold": false
-  },
-  {
     "itemNumber": "O261",
     "category": "other",
     "description": "Collegiate Fennario Wolf Grateful Dead Sock. Size L.",
     "price": 8,
     "image": "/src/images/fennario sock 1.webp",
+    "isSold": false
+  },
+  {
+    "itemNumber": "O262",
+    "category": "other",
+    "description": "Have You Seen Him Jerry Garcia Short Sleeve Shirt. Black. Sizes: M, L, XL.",
+    "price": 10,
+    "image": "/src/images/hysh tee black.webp",
     "isSold": false
   },
   {
