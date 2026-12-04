@@ -334,5 +334,13 @@
     "price": 10,
     "image": "/src/images/hysh tee olive.webp",
     "isSold": false
+  },
+  {
+    "itemNumber": "O265",
+    "category": "other",
+    "description": "Have You Seen Him Jerry Garcia Short Sleeve Shirt. Purple. Sizes: S, L.",
+    "price": 10,
+    "image": "/src/images/hysh tee purple.webp",
+    "isSold": false
   }
 ]
