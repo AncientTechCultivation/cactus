@@ -318,5 +318,13 @@
     "price": 8,
     "image": "/src/images/fennario sock 1.webp",
     "isSold": false
+  },
+  {
+    "itemNumber": "O263",
+    "category": "other",
+    "description": "Have You Seen Him Jerry Garcia Short Sleeve Shirt. Heather Grey. Sizes: M, L, XL.",
+    "price": 10,
+    "image": "/src/images/hysh tee graphite heather.webp",
+    "isSold": false
   }
 ]
