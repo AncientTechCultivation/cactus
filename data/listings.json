@@ -283,9 +283,9 @@
     "itemNumber": "O258",
     "category": "other",
     "description": "Collegiate Fennario Wolf Grateful Dead sticker. 3.5 x 3 inches.",
-    "price": "2",
-    "isSold": false,
-    "image": "/src/images/big_O258.png"
+    "price": 2,
+    "image": "/src/images/fennario sticker.webp",
+    "isSold": false
   },
   {
     "itemNumber": "O259",
